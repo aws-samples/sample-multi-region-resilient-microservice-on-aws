@@ -22,7 +22,7 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <java.version>17</java.version>
-    <mapstruct.version>1.6.3</mapstruct.version>
+    <mapstruct.version>1.7.0</mapstruct.version>
     <!-- Spring Boot 4.0.9's BOM manages Tomcat 11.0.27, Jackson 3.1.7 and log4j 2.25.5. Each is
          past the fixes this pom used to override by hand (Tomcat 11.0.25, Jackson 3.1.6,
          log4j 2.25.4), so the overrides are gone. tests/test_dependency_security_floors.py
@@ -90,7 +90,7 @@
     <dependency>
       <groupId>org.springdoc</groupId>
       <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-      <version>3.3.0</version>
+      <version>3.3.1</version>
     </dependency>
 
     <dependency>
