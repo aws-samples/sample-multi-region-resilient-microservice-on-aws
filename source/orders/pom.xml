@@ -16,7 +16,7 @@
 
 	<properties>
 		<java.version>17</java.version>
-		<mapstruct.version>1.6.3</mapstruct.version>
+		<mapstruct.version>1.7.0</mapstruct.version>
 		<!-- Spring Boot 4.0.9's BOM manages PostgreSQL JDBC 42.7.14, netty 4.2.19, Tomcat 11.0.27,
 		     Jackson 3.1.7 and log4j 2.25.5. Each is past the fixes this pom used to override by hand
 		     (pgjdbc 42.7.12, netty 4.2.17, Tomcat 11.0.25, Jackson 3.1.6, log4j 2.25.4), so the
@@ -71,7 +71,7 @@
 		<dependency>
 			<groupId>software.amazon.awssdk</groupId>
 			<artifactId>dsql</artifactId>
-			<version>2.61.4</version>
+			<version>2.61.7</version>
 		</dependency>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
@@ -98,7 +98,7 @@
 		<dependency>
 		  <groupId>org.springdoc</groupId>
 		  <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-		  <version>3.3.0</version>
+		  <version>3.3.1</version>
 		</dependency>
 
 		<dependency>
